@@ -1,3 +1,11 @@
+/**
+Developer : Samson
+Description : Foundation of SQL 
+Date : 11\05\2025
+Version : 1.0
+**/
+
+
 --How to create a database
 Create Database EmadeDev
 
