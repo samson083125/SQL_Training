@@ -1,3 +1,13 @@
+/**
+Developer : Samson
+Description : Foundation of SQL 
+Date : 11\13\2025
+Version : 1.0
+**/
+
+
+
+
 USE [EmadeDev]
 GO
 
